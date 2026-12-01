@@ -29,6 +29,11 @@
 
         <div class="menu-buttons">
             <button id="newGameButton">New Game</button>
+            <script>
+                document.getElementById('newGameButton').addEventListener('click', function() {
+                    window.location.href = 'story.html';
+                });
+            </script>
             <button id="settingsButton">Settings</button>
             <button id="creditsButton">Credits</button>
             <button id="rulesButton">Rules</button>
