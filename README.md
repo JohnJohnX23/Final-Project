@@ -38,3 +38,30 @@ flowchart TB<br>
     L --> M
 
 
+
+## Story Flowchart
+
+```mermaid
+flowchart TB
+    A(["Start"]) --> B["Backstory"]
+    B --> C["Evidence from Crime Scene"]
+    C --> D{"What will you do?"}
+
+    D --> E["Arrest the Thieves"]
+    D --> F["Let the Thieves Go"]
+    D --> G["Steal the Duck for Yourself"]
+
+    E --> H(["Ending 1: Hero Detective"])
+    F --> I(["Ending 2: Worst Detective Ever"])
+
+    G --> J{"Do You Get Away With It?"}
+    J --> K(["Good Ending: Perfect Crime"])
+    J --> L(["Bad Ending: Caught Red-Handed"])
+
+    H --> M(["End"])
+    I --> M
+    K --> M
+    L --> M
+```
+
+
