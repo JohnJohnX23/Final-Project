@@ -3,7 +3,7 @@
 document.getElementById("newGameButton")?.addEventListener("click", () => {
     window.location.href = "story.html";
 });
-
+/*
 document.getElementById("settingsButton")?.addEventListener("click", () => {
     window.location.href = "story.html";
 });
@@ -15,3 +15,4 @@ document.getElementById("creditsButton")?.addEventListener("click", () => {
 document.getElementById("rulesButton")?.addEventListener("click", () => {
     window.location.href = "story.html";
 });
+*/

@@ -8,7 +8,7 @@ const storyLines = [
 // This will create list the text that the program will iterate through
 
 const boxElement = document.getElementById("story-box");
-const textElement = document.getElementById("Story-text");
+const textElement = document.getElementById("story-text");
 const nextButton = document.getElementById("next-button");
 
 let currentIndex = 0;
@@ -35,7 +35,7 @@ function continueStory() {
 
 function startGame() {
 
-	window.location.href = "scene1.html";
+	window.location.href = "scenes/scene1.html";
 }
 
 // Click the button (or the box itself) to progress through the story flines
