@@ -4,46 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Missing Magical Rubber Duck</title>
-<link rel="stylesheet" href="startloading.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts/story.js" defer></script>
 </head>
  
 <body>
- 
-    <div class="game-container">
- 
-        <header>
-<p class="case-number">CONFIDENTIAL CASE FILE #001</p>
-<h1>The Missing Magical Rubber Duck</h1>
-<p class="subtitle">A Mystery Detective Adventure</p>
-</header>
- 
-        <main>
-<div class="case-info">
-<span>CASE: 001</span>
-<span>STATUS: OPEN</span>
-</div>
- 
-            <div id="story">
-<h2>Welcome, Detective!</h2>
-<p>
-                    A mysterious crime has taken place at the
-                    Royal Museum of Oddities.
-                    Your mission is to solve the case!
-</p>
-</div>
- 
-            <div id="choices" class="choices">
-<button onclick="startGame()">Start Investigation</button>
-</div>
-</main>
- 
-        <footer>
-<p>ROYAL MUSEUM OF ODDITIES | DETECTIVE DIVISION</p>
-</footer>
- 
+    <div id="story-box">
+        <p id="story-text"></p>
+        <button id="next-button">Next</button>
     </div>
- 
-    <script src="script.js"></script>
- 
 </body>
 </html>
