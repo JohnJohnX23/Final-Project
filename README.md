@@ -8,11 +8,6 @@ You need to search for the clues and interrogate the suspects to find out who st
 
 However, during the investigation, something odd occurs – your memories do not seem to correlate with those of the suspects. (this can be changed to something else if we don’t like) 
 
-Good ending- find the thieves  
-
-Bad ending- you let the thief’s escape 
-
-Secret ending- you steal the duck 
 <h1>Team Memebers and roles</h1>
 Isabella - CSS and flow chart
 
@@ -36,5 +31,32 @@ flowchart TB<br>
     I --> M<br>
     K --> M<br>
     L --> M
+
+
+
+## Story Flowchart
+
+```mermaid
+flowchart TB
+    A(["Start"]) --> B["Backstory"]
+    B --> C["Evidence from Crime Scene"]
+    C --> D{"What will you do?"}
+
+    D --> E["Arrest the Thieves"]
+    D --> F["Let the Thieves Go"]
+    D --> G["Steal the Duck for Yourself"]
+
+    E --> H(["Ending 1: Hero Detective"])
+    F --> I(["Ending 2: Worst Detective Ever"])
+
+    G --> J{"Do You Get Away With It?"}
+    J --> K(["Good Ending: Perfect Crime"])
+    J --> L(["Bad Ending: Caught Red-Handed"])
+
+    H --> M(["End"])
+    I --> M
+    K --> M
+    L --> M
+```
 
 
