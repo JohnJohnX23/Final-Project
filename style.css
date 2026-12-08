@@ -1,4 +1,20 @@
 /* Main page */
+/* Hide screens that are not being used */
+.hidden {
+    display: none !important;
+}
+ 
+/* Game screen layout */
+.screen {
+    min-height: 100vh;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+/* Disabled buttons */
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
 body {
     margin: 0;
     padding: 0;

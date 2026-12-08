@@ -8,9 +8,16 @@ document.addEventListener("DOMContentLoaded", () => {
 // Background story
 
 const storyLines = [
-  "The Magical Rubber Duck has vanished!",
-  "No one knows where it is...",
-  "You have been hired to investigate this mysterious disappearance!"
+  "Narrator: Hello there, Detective! It seems that you have a very special case to solve at the Royal Museum of Oddities.",
+  "During the night, the place was burgled and the Golden Rubber Duck was stolen. But this is not your average duck, you see. Legend has it that the possessor of the Golden Rubber Duck will get his or her wish granted.",
+  "The museum has offered a large sum of money to anyone who finds it. And you are the one to look for the duck. You have to find it before the thief does, or else the duck will be lost forever.",
+  "The thief is very clever and has left a trail of clues for you to follow. You have to solve the puzzles and find the duck before it's too late.",
+  "Good luck, Detective!",
+  "Detective: Yet another case, yet another mystery. How hard could it be to find a rubber duck?",
+  "Narrator: You come to the musem and start investigating the room where the duck was stolen.",
+  "Narrator: The glass display case is broken. The muddy footprints are visible by the window, there is a mysterious purple feather and a note.",
+  "Detective: Hmm... it seems that somebody was not very cautious.",
+
 ];
 
 
@@ -138,7 +145,7 @@ function arrestThieves() {
       <h1>Justice Prevails</h1>
       <p>
         The clue led you directly to the culprits. You solved the mystery!
-        The thieves were arrested and the Magical Rubber Duck was returned to the museum.
+        The thieves were arrested and the Magical Rubber Duck was returned to the museum.dialog
       </p>
       <button onclick="location.reload()">Play Again</button>
     </div>

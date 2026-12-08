@@ -17,49 +17,49 @@ const storyLines3 = ["Detective: Yet another case, yet another mystery. How hard
 
 // Scene 2 starts here , alert at index 1 , 2, and 3  that eveidence was found
 const storyLines4 = [
-"Narrator: ", "", "You come to the musem and start investigating the room where the duck was stolen.",
-"Narrator: ", "", "The glass display case is broken. The muddy footprints are visible by the window, there is a mysterious purple feather and a note.",
-"Detective: ", "", "Hmm... it seems that somebody was not very cautious.",
-"Detective: ", "", "Let me see... 'Meet at the old hideout at midnight. Bring the duck.' This makes our task easier!"
+"Narrator: You come to the musem and start investigating the room where the duck was stolen.",
+"Narrator: The glass display case is broken. The muddy footprints are visible by the window, there is a mysterious purple feather and a note.",
+"Detective: Hmm... it seems that somebody was not very cautious.",
+"Detective: Let me see... 'Meet at the old hideout at midnight. Bring the duck.' This makes our task easier!"
 ];
 
 const storyLines5 = [
-  "Narrator: ", "", "Following the footprints and examining the note, you find an abandoned hideout. There are two suspicious thieves quarreling about the Golden Duck inside.",
-  "Thief 1: ", "", "I told you we should have hid it somewhere else!",
-  "Thief 2: ", "", "Don't worry! Nobody knows we're here!",
-  "Detective: ", "", "Well, I know that you're here!",
-  "Narrator: ", "", "At last, you got the thieves and the Golden Duck. What will you do?",
-  "Detective: ", "", "I can choose one of the three options. I can either arrest the thieves, let them go, or... I might want to take the duck home."
+  "Narrator: Following the footprints and examining the note, you find an abandoned hideout. There are two suspicious thieves quarreling about the Golden Duck inside.",
+  "Thief 1: I told you we should have hid it somewhere else!",
+  "Thief 2: Don't worry! Nobody knows we're here!",
+  "Detective: Well, I know that you're here!",
+  "Narrator: At last, you got the thieves and the Golden Duck. What will you do?",
+  "Detective: I can choose one of the three options. I can either arrest the thieves, let them go, or... I might want to take the duck home."
 ];
  // arrest the thieves
  const storyLines6 = [
-  "Detective: ", "", "You two are under arrest now! Give me the duck back!",
-  "Thief 1: ", "", "WHAT? How did you find us?!",
-   "Thief 2: ", "", "You can't do this! We were just having a little fun!",
-  "Detective: ", "", "You two are going to jail for a long time. The duck is safe now.",
-  "Narrator: ", "", "The thieves are arrested and the Golden Duck is returned to the museum. You have solved the case, Detective!"
+  "Detective: You two are under arrest now! Give me the duck back!",
+  "Thief 1: WHAT? How did you find us?!",
+   "Thief 2: You can't do this! We were just having a little fun!",
+  "Detective: You two are going to jail for a long time. The duck is safe now.",
+  "Narrator: The thieves are arrested and the Golden Duck is returned to the museum. You have solved the case, Detective!"
 ];
  // let the thieves go
 const storyLines7 = [
-  "Detective: ", "", "I will let you go this time, but you better not steal again!",
-  "Thief 1: ", "", "Thank you, Detective! We promise we won't steal again!",
-  "Thief 2: ", "", "We are very sorry for what we did. We will make it up to you!",
-  "Narrator: ", "", "The thieves are let go, but the Golden Duck is returned to the museum. You have solved the case, Detective!"
+  "Detective: I will let you go this time, but you better not steal again!",
+  "Thief 1: Thank you, Detective! We promise we won't steal again!",
+  "Thief 2: We are very sorry for what we did. We will make it up to you!",
+  "Narrator: The thieves are let go, but the Golden Duck is returned to the museum. You have solved the case, Detective!"
 ];
  // steal the duck for yourself
 const storyLines8 = [
-  "Detective: ", "", "I will take the duck home with me. I deserve it for solving the case!",
-  "Detective: ", "", "I will keep it for myself and leave the city. Should I go say goodbye to my loved ones or leave immediately?"
+  "Detective: I will take the duck home with me. I deserve it for solving the case!",
+  "Detective: I will keep it for myself and leave the city. Should I go say goodbye to my loved ones or leave immediately?"
 ];
  // goodbye to loved ones
 const storyLines9 = [
-  "Detective: ", "", "I will say goodbye to my loved ones before I leave the city.",
-  "Narrator: ", "", "You say goodbye to your loved ones and leave the city, but you are caught by the police outside of your loved ones' house. You are arrested for stealing the Golden Duck and are sent to jail. The case is closed, Detective!" 
+  "Detective: I will say goodbye to my loved ones before I leave the city.",
+  "Narrator: You say goodbye to your loved ones and leave the city, but you are caught by the police outside of your loved ones' house. You are arrested for stealing the Golden Duck and are sent to jail. The case is closed, Detective!" 
 ];
 // leave immediately
 const storyLines10 = [
-  "Detective: ", "", "I will leave immediately and not say goodbye to my loved ones.",
-  "Narrator: ", "", "You leave the city immediately, go to the airport, and board a plane to a new city. You are never caught by the police and live happily ever after with the Golden Duck. The case is closed, Detective!"
+  "Detective: I will leave immediately and not say goodbye to my loved ones.",
+  "Narrator: You leave the city immediately, go to the airport, and board a plane to a new city. You are never caught by the police and live happily ever after with the Golden Duck. The case is closed, Detective!"
 ];
 // storyLines11 is for the ending of the game, where the player can choose to play again or exit the game
 const storyLines11 = [
