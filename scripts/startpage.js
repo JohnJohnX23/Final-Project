@@ -1,18 +1,21 @@
-// Adding event listeners to buttons
+// This was formerly startpage.js
 
-document.getElementById("newGameButton")?.addEventListener("click", () => {
-    window.location.href = "story.html";
-});
-/*
-document.getElementById("settingsButton")?.addEventListener("click", () => {
-    window.location.href = "story.html";
-});
+document.addEventListener("DOMContentLoaded", () => {
+    const startScreen = document.getElementById("start-screen");
+    const storyScreen = document.getElementById("story-screen");
+    const newGameButton = document.getElementById("newGameButton");
+    
 
-document.getElementById("creditsButton")?.addEventListener("click", () => {
-    window.location.href = "story.html";
-});
 
-document.getElementById("rulesButton")?.addEventListener("click", () => {
-    window.location.href = "story.html";
+
+
+
+
+
+// Adding event listener to New Game button
+
+newGameButton?.addEventListener("click", () => {
+        startScreen?.classList.add("hidden");
+        storyScreen?.classList.remove("hidden");
+    });
 });
-*/
